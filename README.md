@@ -1,5 +1,7 @@
 ![Banner](readme_images/banner.png)
 
+![Stats](https://hackatime.hackclub.com/api/v1/badge/U0ASCH2DQFM/BrundevCoder/TextCraft)
+
 # TextCraft
 
 **TextCraft** is a text styling app where you can costumize you text and just download a png of it!
